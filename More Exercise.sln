@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "From Left to the Right", "From Left to the Right\From Left to the Right.csproj", "{787D0091-C0C7-4C65-9B0E-673E04FB7DF2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "3. Floating Equality", "3. Floating Equality\3. Floating Equality.csproj", "{74DBFCEE-019C-4195-8599-58747A7D0B01}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "04. Refactoring", "04. Refactoring\04. Refactoring.csproj", "{A0DD27EE-C14D-4545-9051-DD610A219C8D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Decrypting Messages", "Decrypting Messages\Decrypting Messages.csproj", "{A89CC673-CBF5-4B95-8E2E-4D19DD8C1265}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "06. Balanced Brackets", "06. Balanced Brackets\06. Balanced Brackets.csproj", "{74409960-4D65-4D71-9EB0-749891AC9BCC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{787D0091-C0C7-4C65-9B0E-673E04FB7DF2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{787D0091-C0C7-4C65-9B0E-673E04FB7DF2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{787D0091-C0C7-4C65-9B0E-673E04FB7DF2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{787D0091-C0C7-4C65-9B0E-673E04FB7DF2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{74DBFCEE-019C-4195-8599-58747A7D0B01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{74DBFCEE-019C-4195-8599-58747A7D0B01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{74DBFCEE-019C-4195-8599-58747A7D0B01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{74DBFCEE-019C-4195-8599-58747A7D0B01}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A0DD27EE-C14D-4545-9051-DD610A219C8D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A0DD27EE-C14D-4545-9051-DD610A219C8D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A0DD27EE-C14D-4545-9051-DD610A219C8D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A0DD27EE-C14D-4545-9051-DD610A219C8D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A89CC673-CBF5-4B95-8E2E-4D19DD8C1265}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A89CC673-CBF5-4B95-8E2E-4D19DD8C1265}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A89CC673-CBF5-4B95-8E2E-4D19DD8C1265}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A89CC673-CBF5-4B95-8E2E-4D19DD8C1265}.Release|Any CPU.Build.0 = Release|Any CPU
+		{74409960-4D65-4D71-9EB0-749891AC9BCC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{74409960-4D65-4D71-9EB0-749891AC9BCC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{74409960-4D65-4D71-9EB0-749891AC9BCC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{74409960-4D65-4D71-9EB0-749891AC9BCC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D790D6DC-2E86-4C59-AAB4-A1DC70E57CA8}
+	EndGlobalSection
+EndGlobal
